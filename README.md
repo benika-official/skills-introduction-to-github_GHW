@@ -78,9 +78,7 @@ An AI agent that accepts voice, text or image input and generates step-by-step i
 ## 🏆 Achievements
 
 - 🥈 Secured **2nd Rank** in the first semester of BCA.
-- 📚 Achieved a CGPA of **9.81/10**.
-- 🐙 Completed GitHub Skills – Introduction to GitHub.
-- 🌍 Participating in MLH Global Hack Week: Open Source.
+
 
 ## 🎨 Beyond Technology
 
@@ -90,13 +88,7 @@ I also enjoy exploring creative and entrepreneurial activities.
 - **Creative Design:** Created social media visuals using Canva.
 - **Communication & Problem-solving:** Enjoy collaborating, sharing ideas and finding creative solutions.
 
-## 📈 GitHub Overview
 
-<div align="center">
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=benika-official&show_icons=true&theme=tokyonight&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=benika-official&layout=compact&theme=tokyonight&hide_border=true)
 
 </div>
 
